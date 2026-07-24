@@ -1,0 +1,98 @@
+       body {
+            font-family: 'Kantumruuy Pro', sans-serif;
+            background: linear-gradient(135deg, #ffeef2, #ffd1dc);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+            width: 100%;
+            max-width: 600px;
+            text-align: center;
+            border: 2px solid #ffb6c1;
+        }
+
+        .code-box {
+            background-color: #fff0f5;
+            border-left: 5px solid #ff69b4;
+            padding: 10px;
+            font-size: 14px;
+            color: #c71585;
+            margin-bottom: 25px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #ff4500;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #4a4a4a;
+            line-height: 1.8;
+            font-size: 16px;
+            text-align: justify;
+            text-indent: 30px;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #ff69b4, #ff4500);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-family: 'Kantumruuy Pro', sans-serif;
+            font-weight: 600;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 69, 0, 0.3);
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 7px 20px rgba(255, 69, 0, 0.4);
+        }
+
+        .hidden-content {
+            display: none;
+            margin-top: 25px;
+            padding-top: 25px;
+            border-top: 2px dashed #ffb6c1;
+            animation: fadeIn 1s ease;
+        }
+
+        .final-box {
+            display: none;
+            background-color: #fff5f5;
+            border: 2px solid #ff4500;
+            padding: 15px;
+            border-radius: 15px;
+            margin-top: 25px;
+            color: #ff4500;
+            font-weight: bold;
+            font-size: 18px;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .heart {
+            color: #ff4500;
+            font-size: 20px;
+        }
